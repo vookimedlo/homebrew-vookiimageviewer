@@ -1,12 +1,12 @@
 cask 'vookiimageviewer-macos' do
-version '2025.02.15'
-url 'https://github.com/vookimedlo/vooki-image-viewer/releases/download/v2025.02.15/VookiImageViewer-brew-macos.zip'
-sha256 '00784638ebdcc7a08869206b6f10d1f726e2447b871351c49b78de5dd2dd23cc'
+version '2025.11.30'
+url 'https://github.com/vookimedlo/vooki-image-viewer/releases/download/v2025.11.30/VookiImageViewer-brew-macos.zip'
+sha256 'fe6f17d2b97d413ed513da4cfe5c046cae7c98b2df29800fd7fa96594d437af0'
 
 name 'VookiImageViewer'
 homepage "https://github.com/vookimedlo/vooki-image-viewer"
 
-depends_on macos: ">= :sonoma"
+depends_on macos: ">= :sequoia"
 
 app 'VookiImageViewer.app'
 desc "Image viewer"
